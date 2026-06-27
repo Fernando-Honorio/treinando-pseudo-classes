@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 20px;
+}
+
+/*PSEUDO-CLASSES*/
+
+/*O :active funciona quando o elemento é ativado*/
+#active:active {
+    color: red;
+}
+
+/*O :visited funciona quando o elemento foi visitado*/
+#visited:visited {
+    color: green;
+}
+
+/*O :hover funciona quando o mouse está sobre o elemento*/
+#hover:hover {
+    color: red;
+}
+
+/*O :checked funciona quando o elemento está marcado*/
+#checked:checked {
+    background-color: red;
+    width: 50px;
+    height: 50px;
+}
+
+/*O disabled funciona quando o elemento estiver desabilado */
+#disabled:disabled {
+    background-color: grey;
+}
+
+/* O enable funciona quando o elemento estiver habilitado*/
+#enabled:enabled {
+   background-color: grey;
+}
+
+/*O focus funciona quando o elemento esta em foco, ou seja, quando é clicado.*/
+#focus:focus {
+    background-color:blue;
+}
+
+/*O read-only funciona quando o elemento está em modo de leitura */
+#read-only:read-only {
+    background-color: yellow;
+}
+
+/*O :empty funciona quando o elemento está vazio*/
+#empty:empty {
+    background-color: rgb(120, 19, 36);
+    width: 100px;
+    height: 20px;
+}
